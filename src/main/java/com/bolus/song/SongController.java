@@ -11,6 +11,8 @@ import java.util.List;
 
 @Controller
 @RequestMapping("/bolus/songs")
+@CrossOrigin(origins = "*")
+
 public class SongController {
 
     private final SongRepository repository;
